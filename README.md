@@ -124,7 +124,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td>Funciones</td>
             <td align="left">Trabajamos Declaración, expresión y flecha; parámetros, return y validación; variables globales y locales; callbacks con forEach, map y filter; closure</td>
             <td align="center"><a href="UA1/S08/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA1/S08/capturas/S08_autonoma_casa-tomillo.png" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA1/S08/capturas/S08_autonoma_casa-tomillo.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S08/capturas/S08_autonoma_listado.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S08/capturas/S08_autonoma_turnos.png" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S09</td>
@@ -598,8 +598,8 @@ El default sigue el enunciado
 | Indicador                                           | Sí  | Aún no |
 | --------------------------------------------------- | --- | ------ |
 | Elijo entre for, while y do while.                  |     |        |
-| Uso break y continue dentro de un ciclo.            |     |        |
-| Creo un vector y uso length, push, pop y join.      |     |        |
+| Uso break y continue dentro de un ciclo.            | ✅  |        |
+| Creo un vector y uso length, push, pop y join.      | ✅  |        |
 | Recorro un vector con for y con for...of.           | ✅  |        |
 | Leo una matriz con [fila][columna].                 |     |        |
 | Leo los datos de un vector de objetos con el punto. | ✅  |        |
@@ -611,27 +611,27 @@ El default sigue el enunciado
 
 **¿Qué muestra?** (prediga y luego compruebe en la consola)
 
-| #   | Código                                                 | Mi predicción | Comprobado |
-| --- | ------------------------------------------------------ | ------------- | ---------- |
-| 1   | `let a = 1; function f() { let a = 2; return a; } f()` |               |            |
-| 2   | `(después de lo anterior) a`                           |               |            |
-| 3   | `function g() { let b = 5; } g(); b`                   |               |            |
-| 4   | `const doble = (n) => n * 2; doble(4)`                 |               |            |
-| 5   | `[1, 2, 3].map((n) => n * 10).join(", ")`              |               |            |
-| 6   | `[5, 8, 2].filter((n) => n > 4).length`                |               |            |
-| 7   | `const s = (x, y) => x + y; s(2)`                      |               |            |
+| #   | Código                                                 | Mi predicción                                           | Comprobado                                                                                        |
+| --- | ------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| 1   | `let a = 1; function f() { let a = 2; return a; } f()` | 2                                                       | 2                                                                                                 |
+| 2   | `(después de lo anterior) a`                           | -                                                       | 1                                                                                                 |
+| 3   | `function g() { let b = 5; } g(); b`                   | No devuelve nada, no tiene return, y b no esta definida | g(); // Se ejecuta, no devuelve nada (undefined) y termina b; // ReferenceError: b is not defined |
+| 4   | `const doble = (n) => n * 2; doble(4)`                 | 8                                                       | 8                                                                                                 |
+| 5   | `[1, 2, 3].map((n) => n * 10).join(", ")`              | 10, 20, 30 (string)                                     | "10, 20, 30"                                                                                      |
+| 6   | `[5, 8, 2].filter((n) => n > 4).length`                | 2                                                       | 2                                                                                                 |
+| 7   | `const s = (x, y) => x + y; s(2)`                      | error                                                   | NaN                                                                                               |
 
 **Autoevaluación**
 
 | Indicador                                      | Sí  | Aún no |
 | ---------------------------------------------- | --- | ------ |
-| Declaro una función y la llamo con argumentos. |     |        |
-| Uso return y entiendo qué pasa si falta.       |     |        |
-| Escribo una función flecha.                    |     |        |
-| Valido los parámetros antes de calcular.       |     |        |
-| Distingo una variable global de una local.     |     |        |
-| Uso forEach, map y filter con un callback.     |     |        |
-| Reconozco un closure y predigo su salida.      |     |        |
+| Declaro una función y la llamo con argumentos. | ✅  |        |
+| Uso return y entiendo qué pasa si falta.       | ✅  |        |
+| Escribo una función flecha.                    | ✅  |        |
+| Valido los parámetros antes de calcular.       |     | ✅     |
+| Distingo una variable global de una local.     | ✅  |        |
+| Uso forEach, map y filter con un callback.     |     | ✅     |
+| Reconozco un closure y predigo su salida.      |     | ✅     |
 
 </details>
 
@@ -640,23 +640,23 @@ El default sigue el enunciado
 
 **Problema → ventaja** (complete con sus palabras)
 
-| Herramienta       | ¿Qué problema resuelve? | ¿Qué ventaja trae? |
-| ----------------- | ----------------------- | ------------------ |
-| Vector            |                         |                    |
-| Vector de objetos |                         |                    |
-| Función           |                         |                    |
-| forEach           |                         |                    |
-| map               |                         |                    |
-| filter            |                         |                    |
-| Clase             |                         |                    |
+| Herramienta       | ¿Qué problema resuelve?                                       | ¿Qué ventaja trae?                                                    |
+| ----------------- | ------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Vector            | Evita crear muchas variables                                  | Permite guardar,recorrer y acceder a muchos valores de forma ordenada |
+| Vector de objetos | Mismos datos pero en diferentes arreglos                      | Codigo claro y fácil de ordenar o buscar                              |
+| Función           | Evita repetir bloques de codigos iguales en el mismo programa | Reutiliza la logica y mantiene el codigo ordenado                     |
+| forEach           | Escribir for innecesarios                                     | Imprime,suma o actualiza algo externo por cada elemento del arreglo   |
+| map               | Evita crear un arreglo vacio                                  | Genera un nuevo arreglo con el mismo largo del original               |
+| filter            | Recorrer un arreglo con un if                                 | Devuelve un nuevo arreglo del mismo tamaño o menor que el original    |
+| Clase             | Crear objetos repetitivos con iguales propiedades y metodos   | Molde o plantilla para crear multiples objetos con igual estructura   |
 
 **¿Qué muestra?** (prediga y luego compruebe en la consola)
 
 | #   | Código                                                                                       | Mi predicción | Comprobado |
 | --- | -------------------------------------------------------------------------------------------- | ------------- | ---------- |
-| 1   | `[3, 8, 1].map((n) => n * 2)`                                                                |               |            |
-| 2   | `[3, 8, 1].filter((n) => n > 2)`                                                             |               |            |
-| 3   | `const r = [3, 8, 1].forEach((n) => n * 2); r`                                               |               |            |
+| 1   | `[3, 8, 1].map((n) => n * 2)`                                                                | 6, 16, 2      |            |
+| 2   | `[3, 8, 1].filter((n) => n > 2)`                                                             | 3, 8          |            |
+| 3   | `const r = [3, 8, 1].forEach((n) => n * 2); r`                                               | 6, 16, 2      |            |
 | 4   | `[3, 8, 1].filter((n) => n > 5).map((n) => n + 1)`                                           |               |            |
 | 5   | `class A { constructor(n) { this.n = n; } doble() { return this.n * 2; } } new A(4).doble()` |               |            |
 | 6   | `const o = { n: 1 }; o.m`                                                                    |               |            |
