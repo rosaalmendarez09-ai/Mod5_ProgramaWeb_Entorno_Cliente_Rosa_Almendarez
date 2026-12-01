@@ -123,7 +123,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S08</td>
             <td>Funciones</td>
             <td align="left">Trabajamos Declaración, expresión y flecha; parámetros, return y validación; variables globales y locales; callbacks con forEach, map y filter; closure</td>
-            <td align="center"><a href="UA1/S08/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA1/S08/turnos/js/turnos.js" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA1/S08/capturas/S08_autonoma_casa-tomillo.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S08/capturas/S08_autonoma_listado.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S08/capturas/S08_autonoma_turnos.png" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
