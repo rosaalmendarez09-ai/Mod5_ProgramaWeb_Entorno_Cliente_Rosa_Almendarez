@@ -681,7 +681,13 @@ El default sigue el enunciado
 
 ```text
 body
-├─
+├─h1
+├─p
+├─ul
+| ├─li
+| ├─li
+| └─li
+└─script
 ```
 
 **¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe)
