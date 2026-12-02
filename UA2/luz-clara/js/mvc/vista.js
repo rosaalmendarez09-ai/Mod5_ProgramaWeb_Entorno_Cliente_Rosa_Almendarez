@@ -33,6 +33,7 @@ class VistaReservas {
     // y tambien en rojo en la consola
     console.error(texto);
   }
+
   // nuevo (S13) Lo llama el CONTROLADOR en reservar() si el modelo acepto la reserva
   // metodo nuevo lo llama el controlador para borrar el aviso si la reserva es valida
   limpiarAviso() {

@@ -11,6 +11,7 @@ class ControladorReservas {
     if (!this.modelo.agregar(nueva)) {
       // ! no logico, invierte el boolean
       this.vista.error(`Precio inválido para ${cliente}`);
+
       // S13 si no hubo error: validar la reserva
     } else {
       this.vista.limpiarAviso();
