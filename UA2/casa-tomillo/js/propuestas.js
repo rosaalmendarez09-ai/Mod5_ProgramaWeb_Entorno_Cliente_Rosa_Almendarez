@@ -1,4 +1,4 @@
-// propuestas.js - Las tarjetas de las portadas id="propuestas" class="seccion"
+s; // propuestas.js - Las tarjetas de las portadas id="propuestas" class="seccion"
 
 // cuantas en la página
 const tarjeta = document.getElementsByClassName("tarjeta");
@@ -18,11 +18,20 @@ const seccion = document.querySelector("#propuestas-seccion");
 
 // revisar da 12 y debe ser 7!!!!!!!!!!
 if (seccion) {
-  const parrafo = seccion.querySelectorAll("p");
-  console.log(`Párrafos en la sección: ${parrafo.length}`);
+  const parrafo = document.getElementById("#propuestas");
 }
+console.log(`Párrafos en la sección: ${parrafo.children.length}`);
 
-// PRACTICAS DIFERENTES FORMAS DE MOSTRA
+const precio = document.querySelector("tarjeta-dato");
+const formateado = [68000];
+montos.forEach((p, i) => {
+  const m = desde[i].toLocalStream("es.CR");
+});
+innerHTML = " ";
+p.innerHTML = `4 sesiones <strong>¢${monto}</strong>`; // PRACTICAS
+console.log(``);
+
+//  DIFERENTES FORMAS DE MOSTRA
 //titulos con forEach
 // titulosTodos.forEach((t) => console.log(`Titulo: ${t.textContent.trim()}`));
 
