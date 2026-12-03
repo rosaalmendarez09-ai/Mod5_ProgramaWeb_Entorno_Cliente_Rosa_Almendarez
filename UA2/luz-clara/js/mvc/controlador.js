@@ -1,4 +1,5 @@
 // controlador.js - CONTROLADOR: recibe la accion y coorrdina
+
 class ControladorReservas {
   constructor(modelo, vista) {
     //recibe los objetos
@@ -11,8 +12,8 @@ class ControladorReservas {
       // ! no logico, invierte el boolean
       this.vista.error(`Precio inválido para ${cliente}`);
       //S13 si no hubo error. validar la reserva
-    } else {
-      //borrar aviso anterior
+    } else{
+      //borrar aviso anterior 
       this.vista.limpiarAviso();
     }
   }

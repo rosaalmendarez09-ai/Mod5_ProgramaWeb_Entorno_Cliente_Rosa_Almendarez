@@ -22,24 +22,21 @@ class VisitaReservas {
     //innerHTML porque lleva la etiqueta <strong>
     p.innerHTML = `Ingresos: <strong>¢${m}</strong>`;
   }
-
   error(texto) {
     const aviso = document.getElementById("aviso-reservas");
-    // textContent: solo texto, en la pagina
     aviso.textContent = texto;
-
-    // pintar de rojo el mesaje de error
-    aviso.classList.add("aviso-error"); //S13 estilo por clase
-    // y tambien en rojo en la consola
+    //pintar de rojo el mensaje de error
+    aviso.classList.add("aviso-error"); //S13 ESTILO POR CLASE
+    //y tambien en rojo en la consola, para quien programa
     console.error(texto);
   }
-
-  // nuevo (S13) Lo llama el CONTROLADOR en reservar() si el modelo acepto la reserva
-  // metodo nuevo lo llama el controlador para borrar el aviso si la reserva es valida
+  //NUEVO(S23) LO LLAMA EL contador EN RESERVAR( SI EL MODELO ACEPTA LA RESERVA)
+  //METODO NUEVO  lo llama el controlador para borrar el aviso si la reserva es valida
   limpiarAviso() {
-    const aviso = document.getElementsById("aviso-reservas");
-    aviso.textContent = "";
-    // quita el rojo y deja aspecto normal
-    aviso.classList.remove("aviso-error");
-  }
+  const aviso = document.getElementById("aviso-reservas");
+  aviso.textContent ="";
+  //quita el rojo y deja aspecto normal
+  aviso.classList.remove("aviso-error");
+
+}
 }

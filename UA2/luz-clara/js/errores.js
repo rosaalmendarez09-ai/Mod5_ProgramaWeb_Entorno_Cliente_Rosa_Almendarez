@@ -1,15 +1,12 @@
-// errores.js - try, catch y finally
-try {
-  // Intenta ejecutar
-  console.log("Inicio");
-  const nombre = "ana"; //como si fuera cancelar
-  console.log(nombre.toUpperCase()); //falla, null no tiene metodos
-  console.log("Esta linea no se muestra");
-} catch (error) {
-  //si algo falla se muestra acá
-  console.log("Se atrapó", error.message);
-  // } finally {
-  //Siempre se ejecuta
-  console.log("Fin del intento");
-}
-console.log("El programa sigue"); //no se detiene
+//errores.js -try, catch y finally
+ try { // intenta ejecutar
+ console.log("Inicio");
+ const nombre = ana; // como si se cancelara
+ console.log(nombre.toUpperCase()); // falla: null no tiene métodos
+ console.log("Esta línea no se muestra");
+ } catch (error) { // si algo falló, viene aquí
+ console.log("Se atrapó:", error.message);
+ } finally { // siempre se ejecuta
+ console.log("Fin del intento");
+ }
+ console.log("El programa sigue"); // no se detuvo

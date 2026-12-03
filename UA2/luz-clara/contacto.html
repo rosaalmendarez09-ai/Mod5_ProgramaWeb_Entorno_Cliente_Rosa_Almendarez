@@ -12,12 +12,15 @@
       name="keywords"
       content="contacto, reservas, tarifas, sesión fotográfica"
     />
+
     <title>Contacto | Estudio Luz Clara</title>
+
     <link rel="icon" href="recursos/favicon.png" type="image/png" />
     <link rel="stylesheet" href="css/estilos.css" />
     <link rel="stylesheet" href="css/interacciones.css" />
     <script src="js/app.js" defer></script>
   </head>
+
   <body>
     <!-- ═══ CABECERA · idéntica a la de index.html ═══ -->
     <header id="cabecera" class="cabecera">
@@ -39,12 +42,13 @@
         </svg>
         <span class="logo-texto">Estudio Luz Clara</span>
       </a>
+
       <nav class="navegacion" aria-label="Navegación principal">
         <!-- ═══ S25 · EL BOTÓN HAMBURGUESA, SIN JAVASCRIPT ═══
-La casilla guarda el estado abierto/cerrado. La etiqueta
-actúa como interruptor: al pulsarla, la casilla cambia.
-⚠ LA CASILLA VA ANTES DEL <ul>: el selector ~ del CSS solo
-alcanza hermanos POSTERIORES. -->
+           La casilla guarda el estado abierto/cerrado. La etiqueta
+           actúa como interruptor: al pulsarla, la casilla cambia.
+           ⚠ LA CASILLA VA ANTES DEL <ul>: el selector ~ del CSS solo
+             alcanza hermanos POSTERIORES.                          -->
         <input type="checkbox" id="abrir-menu" class="menu-control" />
         <label for="abrir-menu" class="menu-boton">
           <span class="menu-barra"></span>
@@ -52,6 +56,7 @@ alcanza hermanos POSTERIORES. -->
           <span class="menu-barra"></span>
           <span class="menu-texto">Menú</span>
         </label>
+
         <ul class="menu">
           <li><a href="index.html" class="menu-enlace">Inicio</a></li>
           <li><a href="galeria.html" class="menu-enlace">Galería</a></li>
@@ -62,6 +67,7 @@ alcanza hermanos POSTERIORES. -->
         </ul>
       </nav>
     </header>
+
     <main id="contenido">
       <section id="intro" class="pagina-encabezado">
         <h1 class="pagina-titulo">Hablemos de su proyecto</h1>
@@ -70,17 +76,20 @@ alcanza hermanos POSTERIORES. -->
           hábiles.
         </p>
       </section>
+
       <!-- ═══════════════════════════════════════════════════════════
-TARIFAS · aquí se practica el estilo de TABLA (S18)
-═══════════════════════════════════════════════════════════ -->
+         TARIFAS · aquí se practica el estilo de TABLA (S18)
+         ═══════════════════════════════════════════════════════════ -->
       <section id="tarifas" class="seccion">
         <h2 class="seccion-titulo">Tarifas y duración</h2>
+
         <div class="tabla-envoltorio">
           <table class="tabla">
             <caption class="tabla-titulo">
               Tarifas vigentes a agosto de 2026. Incluyen edición y entrega
               digital.
             </caption>
+
             <thead>
               <tr>
                 <th scope="col">Tipo</th>
@@ -89,6 +98,7 @@ TARIFAS · aquí se practica el estilo de TABLA (S18)
                 <th scope="col">Precio ₡</th>
               </tr>
             </thead>
+
             <tbody>
               <tr>
                 <td rowspan="3">Retrato</td>
@@ -106,6 +116,7 @@ TARIFAS · aquí se practica el estilo de TABLA (S18)
                 <td>45 minutos</td>
                 <td>38 000</td>
               </tr>
+
               <tr>
                 <td rowspan="2">Producto</td>
                 <th scope="row">Catálogo básico</th>
@@ -117,6 +128,7 @@ TARIFAS · aquí se practica el estilo de TABLA (S18)
                 <td>Hasta 40 piezas</td>
                 <td>68 000</td>
               </tr>
+
               <tr>
                 <td rowspan="2">Eventos</td>
                 <th scope="row">Media jornada</th>
@@ -129,6 +141,7 @@ TARIFAS · aquí se practica el estilo de TABLA (S18)
                 <td>210 000</td>
               </tr>
             </tbody>
+
             <tfoot>
               <tr>
                 <td colspan="4">
@@ -139,18 +152,21 @@ TARIFAS · aquí se practica el estilo de TABLA (S18)
           </table>
         </div>
       </section>
+
       <!-- ═══════════════════════════════════════════════════════════
-FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
-═══════════════════════════════════════════════════════════ -->
+         FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
+         ═══════════════════════════════════════════════════════════ -->
       <section id="solicitud" class="seccion seccion-alterna">
         <h2 class="seccion-titulo">Solicitar una sesión</h2>
+
         <form action="#" method="post" class="formulario">
           <fieldset class="grupo">
             <legend class="grupo-titulo">Sus datos</legend>
+
             <p class="campo">
               <label for="nombre" class="campo-etiqueta"
-                >Nombre completo
-              </label>
+                >Nombre completo *</label
+              >
               <input
                 type="text"
                 id="nombre"
@@ -162,10 +178,11 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
                 placeholder="Ana Rodríguez Mora"
               />
             </p>
+
             <p class="campo">
               <label for="correo" class="campo-etiqueta"
-                >Correo electrónico
-              </label>
+                >Correo electrónico *</label
+              >
               <input
                 type="email"
                 id="correo"
@@ -175,8 +192,9 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
                 placeholder="persona@ejemplo.com"
               />
             </p>
+
             <p class="campo">
-              <label for="telefono" class="campo-etiqueta">Teléfono </label>
+              <label for="telefono" class="campo-etiqueta">Teléfono *</label>
               <input
                 type="tel"
                 id="telefono"
@@ -192,10 +210,12 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
               >
             </p>
           </fieldset>
+
           <fieldset class="grupo">
             <legend class="grupo-titulo">Sobre la sesión</legend>
+
             <p class="campo">
-              <label for="tipo" class="campo-etiqueta">Tipo de sesión </label>
+              <label for="tipo" class="campo-etiqueta">Tipo de sesión *</label>
               <select id="tipo" name="tipo" class="campo-entrada" required>
                 <option value="">Seleccione una opción</option>
                 <option value="retrato">Retrato</option>
@@ -203,6 +223,7 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
                 <option value="evento">Evento</option>
               </select>
             </p>
+
             <p class="campo">
               <label for="fecha" class="campo-etiqueta">Fecha tentativa</label>
               <input
@@ -212,6 +233,7 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
                 class="campo-entrada"
               />
             </p>
+
             <p class="campo">
               <label for="personas" class="campo-etiqueta"
                 >Cantidad de personas</label
@@ -227,8 +249,9 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
                 value="1"
               />
             </p>
+
             <fieldset class="grupo-opciones">
-              <legend class="grupo-titulo">Lugar de la sesión</legend>
+              <legend class="grupo-titulo">Lugar de la sesión *</legend>
               <p class="opcion">
                 <input
                   type="radio"
@@ -267,6 +290,7 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
                 >
               </p>
             </fieldset>
+
             <p class="campo">
               <label for="mensaje" class="campo-etiqueta"
                 >Cuéntenos qué necesita</label
@@ -281,6 +305,7 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
               <small class="campo-ayuda">Máximo 400 caracteres.</small>
             </p>
           </fieldset>
+
           <fieldset class="grupo">
             <legend class="grupo-titulo">Confirmación</legend>
             <p class="opcion">
@@ -296,6 +321,7 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
               </label>
             </p>
           </fieldset>
+
           <p class="fila-botones">
             <button type="submit" class="boton boton-principal">
               Enviar solicitud
@@ -304,11 +330,13 @@ FORMULARIO · aquí se practica el estilo de FORMULARIO (S18)
           </p>
         </form>
       </section>
+
       <!-- ═══════════════════════════════════════════════════════════
-CÓMO LLEGAR · dos columnas con FLEXBOX
-═══════════════════════════════════════════════════════════ -->
+         CÓMO LLEGAR · dos columnas con FLEXBOX
+         ═══════════════════════════════════════════════════════════ -->
       <section id="ubicacion" class="seccion">
         <h2 class="seccion-titulo">Cómo llegar</h2>
+
         <div class="dos-columnas">
           <div class="columna-texto">
             <h3 class="subtitulo">Dirección</h3>
@@ -317,6 +345,7 @@ CÓMO LLEGAR · dos columnas con FLEXBOX
               75 metros norte de la panadería<br />
               San José, Costa Rica
             </address>
+
             <h3 class="subtitulo">Horario de atención</h3>
             <ul class="lista-simple">
               <li>Lunes a viernes: 9:00 a. m. – 6:00 p. m.</li>
@@ -324,8 +353,9 @@ CÓMO LLEGAR · dos columnas con FLEXBOX
               <li>Domingos: cerrado</li>
             </ul>
           </div>
-          <!-- ▸▸ MARCADOR DE IMAGEN ◂◂ recursos/mapa.jpg · 800 × 600 px
-Puede ser una captura de mapa o una foto de la fachada -->
+
+          <!-- ▸▸ MARCADOR DE IMAGEN ◂◂  recursos/mapa.jpg  ·  800 × 600 px
+             Puede ser una captura de mapa o una foto de la fachada -->
           <figure class="columna-imagen">
             <picture>
               <source
@@ -349,6 +379,7 @@ Puede ser una captura de mapa o una foto de la fachada -->
           </figure>
         </div>
       </section>
+
       <!-- S10: vista de la miniaplicación escribe las reservas -->
       <section id="reservas" class="seccion">
         <h2 class="seccion-titulo">Reservas de la semana</h2>
@@ -357,6 +388,7 @@ Puede ser una captura de mapa o una foto de la fachada -->
         <p id="aviso-reservas"></p>
       </section>
     </main>
+
     <!-- ═══ PIE · idéntico al de index.html ═══ -->
     <footer id="pie" class="pie">
       <div class="pie-columnas">
@@ -364,6 +396,7 @@ Puede ser una captura de mapa o una foto de la fachada -->
           <h2 class="pie-titulo">Estudio Luz Clara</h2>
           <p class="pie-texto">Fotografía con luz natural desde 2014.</p>
         </div>
+
         <div class="pie-bloque">
           <h2 class="pie-titulo">Contacto</h2>
           <address class="pie-datos">
@@ -374,6 +407,7 @@ Puede ser una captura de mapa o una foto de la fachada -->
             >
           </address>
         </div>
+
         <div class="pie-bloque">
           <h2 class="pie-titulo">Horario</h2>
           <p class="pie-texto">
@@ -382,12 +416,14 @@ Puede ser una captura de mapa o una foto de la fachada -->
           </p>
         </div>
       </div>
+
       <p class="pie-creditos"><small>&copy; 2026 · Estudio Luz Clara</small></p>
     </footer>
     <!-- <script src="js/ficha.js"></script>
-<script src="js/tarifas.js"></script>
-<script src="js/servicios.js"></script>
-<script src="js/nombre.js"></script> -->
+    <script src="js/tarifas.js"></script>
+    <script src="js/servicios.js"></script>
+    <script src="js/nombre.js"></script> -->
+
     <!-- S09 miniaplicacion MVC: el orden importa -->
     <script src="js/mvc/modelo.js"></script>
     <script src="js/mvc/vista.js"></script>
