@@ -12,6 +12,7 @@ class Grupo {
     this.taller = taller;
     this.lista = [];
   }
+
   // metodo: valida cuantos estan ocupados
   ocupados() {
     let suma = 0;
@@ -20,6 +21,7 @@ class Grupo {
     });
     return suma;
   }
+
   // metodo: valida el limite (8) y guarda
   agregar(inscripcion) {
     if (this.ocupados() + inscripcion.personas > 8) {

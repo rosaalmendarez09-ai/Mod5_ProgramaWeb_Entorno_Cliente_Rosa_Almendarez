@@ -1,3 +1,7 @@
+/*Comprendiendo archivo vista
+Que debo mostrar: Los grupos(talleres) y los ocupados y un mensaje de error si algo falla(no campos)
+*/
+
 class VistaGrupo {
   // no necesita constructor
   mostrar(grupo) {

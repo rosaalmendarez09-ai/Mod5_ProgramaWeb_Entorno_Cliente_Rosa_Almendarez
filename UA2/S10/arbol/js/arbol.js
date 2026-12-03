@@ -2,6 +2,15 @@
 
 // document.body es el nodo <body>
 const cuerpo = document.body;
-const hijosBody = body.children;
+const lista = document.querySelector("ul");
 
-console.log("");
+console.log("Cantidad de hijos:", cuerpo.children.length);
+for (const h of cuerpo.children) {
+  console.log("Hijo de <body>", h.tagName);
+}
+
+console.log("Talleres en la lista <ul>:", lista.children.length);
+
+console.log("Primer taller:", lista.firstElementChild.textContent);
+
+console.log("Padre de <ul>:", lista.parentElement.tagName);
