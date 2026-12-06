@@ -41,8 +41,6 @@ document.getElementsByClassName("tarjeta-dato");
 
 // Crear y agregar el aviso de matrícula al final de la sección
 const aviso = document.createElement("p");
-aviso.className = "aviso-matricula";
+aviso.className = "seccion-entrada";
 aviso.textContent = "Matrícula abierta ₡10 000 por persona.";
 seccion.append(aviso);
-aviso.innerHTML =
-  "<p style = 'text-align: center'>Matrícula abierta ₡10 000 por persona.</p>";
