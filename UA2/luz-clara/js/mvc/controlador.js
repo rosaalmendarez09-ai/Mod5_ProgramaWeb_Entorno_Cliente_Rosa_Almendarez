@@ -28,13 +28,13 @@ class ControladorReservas {
   // Metodo guardar
   guardar() {
     // strinify para convertir el vector de objetos a texto
-    const texto = JSON.stringify(this.model.lista);
+    const texto = JSON.stringify(this.modelo.lista);
     // Guardar en localStorage la clave y su texto
     localStorage.setItem("luzclara.reservas", texto);
     console.log(`Guardadas: ${this.modelo.lista.length} reservas`);
   }
 
-  // Las nuevas guradadas rtemplazan a las del inicio
+  // Las nuevas guradadas remplazan a las del inicio
   // Nuevo metodo
   cargar() {
     const texto = localStorage.getItem("luzclara.reservas");
