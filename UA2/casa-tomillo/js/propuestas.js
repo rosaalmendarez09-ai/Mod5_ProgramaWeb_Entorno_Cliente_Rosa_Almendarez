@@ -23,8 +23,8 @@ console.log(`Párrafos en la sección: ${parrafos.length}`);
 const precio = document.querySelector(".tarjeta-dato");
 const monto = 68000;
 const formateo = monto.toLocaleString("es-CR");
-innerHTML = " ";
-precio.innerHTML = `4 sesiones · <strong>₡${formateo}</strong>`;
+// innerHTML = " ";
+precio.innerHTML = `<strong>4 sesiones · ₡${formateo}</strong>`;
 document.getElementsByClassName("tarjeta-dato");
 
 //  DIFERENTES FORMAS DE MOSTRA
@@ -42,5 +42,7 @@ document.getElementsByClassName("tarjeta-dato");
 // Crear y agregar el aviso de matrícula al final de la sección
 const aviso = document.createElement("p");
 aviso.className = "aviso-matricula";
-aviso.textContent = "Matrícula abierta para los próximos grupos.";
+aviso.textContent = "Matrícula abierta ₡10 000 por persona.";
 seccion.append(aviso);
+aviso.innerHTML =
+  "<p style = 'text-align: center'>Matrícula abierta ₡10 000 por persona.</p>";
