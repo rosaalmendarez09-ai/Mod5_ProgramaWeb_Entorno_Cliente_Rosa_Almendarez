@@ -14,6 +14,7 @@ class Reservas {
   constructor() {
     this.lista = []; //Todas las reservas.Propiedad vector empieza vacia y guarda objetos de Reserva
   }
+
   agregar(reseva) {
     //Metodo con parámetro.En una clase, se escriben sin la palabra funtion
     if (reseva.precio <= 0) {
@@ -23,6 +24,7 @@ class Reservas {
     this.lista.push(reseva); //push sobre la propiedad.Guarda la reserva en la lista de este objeto
     return true;
   }
+
   ingresos() {
     let suma = 0;
     this.lista.forEach((r) => {

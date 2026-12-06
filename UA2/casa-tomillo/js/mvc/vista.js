@@ -3,20 +3,17 @@ Que debo mostrar: Los grupos(talleres) y los ocupados y un mensaje de error si a
 */
 
 class VistaGrupo {
-  // no necesita constructor
-  mostrar(grupo) {
-    console.log(`${grupo.taller} • ${grupo.ocupados()} de 8`);
-
-    grupo.lista.forEach((grupo) =>
-      console.log(`- ${grupo.nombre}: ${grupo.personas}`),
-    );
-  }
-
-  inscripcion(taller, nombre, personas) {
-    console.log(`${taller} • ${nombre} • ${personas}`);
-  }
-
-  error(texto) {
-    console.error(texto); //mensaje en rojo de Elena Ruiz(no cabe) y grupo con 7 de 8
+  mostrar(lista) {
+    const estado = document.querySelector("#estado-grupo");
+    li.innerHTML = "";
+    lista.forEach((element) => {});
   }
 }
+
+// class Grupo {
+//   constructor(taller) {
+//     this.taller = taller;
+//     this.lista = [];
+//   }
+const vaciar = document.querySelector("lista-grupo");
+const escribir = document.querySelector("#aviso-grupo");
