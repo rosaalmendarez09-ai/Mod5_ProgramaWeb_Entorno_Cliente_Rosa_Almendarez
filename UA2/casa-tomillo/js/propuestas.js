@@ -1,4 +1,4 @@
-s; // propuestas.js - Las tarjetas de las portadas id="propuestas" class="seccion"
+// propuestas.js - Las tarjetas de las portadas id="propuestas" class="seccion"
 
 // cuantas en la página
 const tarjeta = document.getElementsByClassName("tarjeta");
@@ -14,22 +14,18 @@ if (titulosTodos.length > 0) {
   }
 }
 
-const seccion = document.querySelector("#propuestas-seccion");
+// revisar debe ser 7!!!!!!!!!!
+const seccion = document.getElementById("propuestas");
+const parrafos = seccion.getElementsByTagName("p");
+console.log(`Párrafos en la sección: ${parrafos.length}`);
 
-// revisar da 12 y debe ser 7!!!!!!!!!!
-if (seccion) {
-  const parrafo = document.getElementById("#propuestas");
-}
-console.log(`Párrafos en la sección: ${parrafo.children.length}`);
-
-const precio = document.querySelector("tarjeta-dato");
-const formateado = [68000];
-montos.forEach((p, i) => {
-  const m = desde[i].toLocalStream("es.CR");
-});
+// innerHTML primer class = "tarjeta-dato"
+const precio = document.querySelector(".tarjeta-dato");
+const monto = 68000;
+const formateo = monto.toLocaleString("es-CR");
 innerHTML = " ";
-p.innerHTML = `4 sesiones <strong>¢${monto}</strong>`; // PRACTICAS
-console.log(``);
+precio.innerHTML = `4 sesiones · <strong>₡${formateo}</strong>`;
+document.getElementsByClassName("tarjeta-dato");
 
 //  DIFERENTES FORMAS DE MOSTRA
 //titulos con forEach
@@ -42,3 +38,9 @@ console.log(``);
 // //tarjeta con esa clase
 // const clase = document.getElementsByClassName(".tarjeta-titulo");
 // console.log(`Titulo ${titulo1.textContent}`);
+
+// Crear y agregar el aviso de matrícula al final de la sección
+const aviso = document.createElement("p");
+aviso.className = "aviso-matricula";
+aviso.textContent = "Matrícula abierta para los próximos grupos.";
+seccion.append(aviso);
