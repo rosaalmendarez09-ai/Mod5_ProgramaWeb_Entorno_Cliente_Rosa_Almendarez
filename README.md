@@ -88,7 +88,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S03</td>
             <td>Entorno en el laboratorio y mi primer script</td>
             <td align="left">Aprendí como reconocer MVC y enlazar JavaScript a mis documentos .html y uso de defer</td>
-            <td align="center"><a href="casa-tomillo/js/talleres.js" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA1/S03/horario/js/horarios.js" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA1/S03/capturas/S03Talleres.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S03/capturas/S03horarios.png" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
@@ -109,7 +109,7 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S06</td>
             <td>Decisiones y depuración en el navegador</td>
             <td align="left">Trabajamos if, else if, else, operador ternario,switch(break) y depurar con punto de interrupción además el uso de try, catch y finally</td>
-            <td align="center"><a href="casa-tomillo/js/cupos.js" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA1/S06/depurar/js/descuento.js" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA1/S06/capturas/S06_autonoma_casa_tomillo.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S06/capturas/S06_autonoma_horario.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S06/capturas/S06_autonoma_depurar.png" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
@@ -130,8 +130,8 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S09</td>
             <td>Objetos y clases + integración MVC · Introducción al DOM</td>
             <td align="left">Trabajamos: vectores, matrices, objetos, funciones, for, for... of, forEach, map y filter.Objetos, clases y miniaplicacion MVC</td>
-            <td align="center"><a href="UA1/S09/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA1/S09/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA1/S09/repaso/js/callbacks.js" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA1/S09/capturas/S09_autonoma_curso.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S09/capturas/S09_autonoma_casa_tomillo.png" target="_blank" rel="noopener">Ver</a><br><a href="UA1/S09/capturas/S09_autonoma_repaso.png" target="_blank" rel="noopener">Ver</a></td>
         </tr>
     </tbody>
 </table>
@@ -156,13 +156,13 @@ Mod5_PrograWeb_EntornoCliente-Nombre/
             <td align="center">S10</td>
             <td>El DOM y sus selectores</td>
             <td align="left">Trabajamos el árbol de nodos:metodos de document(un nodo o null), elements y all(colección, NodeList); id, class, #, name, query. Selectores(objetos del DOM)</td>
-            <td align="center"><a href="UA2/S10/" target="_blank" rel="noopener">Ver</a></td>
-            <td align="center"><a href="UA2/S10/capturas/" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S10/arbol/js/arbol.js" target="_blank" rel="noopener">Ver</a></td>
+            <td align="center"><a href="UA2/S10/capturas/S10_autonoma_arbol.png" target="_blank" rel="noopener">Ver</a><br><a href="UA2/S10/capturas/S10_autonoma_casa_tomillo.png" target="_blank" rel="noopener">Ver</a><br><a href="UA2/S10/capturas/S10_autonoma_formulario.png" target="_blank" rel="noopener">Ver</a><br><a href="UA2/S10/capturas/S10_autonoma_casa_tomillo.png" target="_blank" rel="noopener">Ver</a></td>
         </tr>
         <tr>
             <td align="center">S11</td>
             <td>Eventos</td>
-            <td align="left">(Completar al terminar la sesión)</td>
+            <td align="left">Trabajamos addEventListener, onclick, dblclick,objeto evento, preventDefault</td>
             <td align="center"><a href="UA2/S11/" target="_blank" rel="noopener">Ver</a></td>
             <td align="center"><a href="UA2/S11/capturas/" target="_blank" rel="noopener">Ver</a></td>
         </tr>
@@ -692,15 +692,15 @@ body
 
 **¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe)
 
-| #   | Código                                                      | Mi predicción | Comprobado |
-| --- | ----------------------------------------------------------- | ------------- | ---------- |
-| 1   | `document.getElementById("titulo").textContent`             |               |            |
-| 2   | `document.getElementsByClassName("plato").length`           |               |            |
-| 3   | `document.querySelector(".plato").textContent`              |               |            |
-| 4   | `document.querySelectorAll("li")[1].textContent`            |               |            |
-| 5   | `document.getElementById("precio").parentElement.tagName`   |               |            |
-| 6   | `p.textContent (después del innerHTML)`                     |               |            |
-| 7   | `document.getElementById("precio") (después del innerHTML)` |               |            |
+| #   | Código                                                      | Mi predicción                                    | Comprobado |
+| --- | ----------------------------------------------------------- | ------------------------------------------------ | ---------- |
+| 1   | `document.getElementById("titulo").textContent`             | Se muestra todo el texto al estar entre comillas |            |
+| 2   | `document.getElementsByClassName("plato").length`           | Se muestra todo el texto al estar entre comillas |            |
+| 3   | `document.querySelector(".plato").textContent`              | Se muestra todo el texto al estar entre comillas |            |
+| 4   | `document.querySelectorAll("li")[1].textContent`            | Se muestra todo el texto al estar entre comillas |            |
+| 5   | `document.getElementById("precio").parentElement.tagName`   | Se muestra todo el texto al estar entre comillas |            |
+| 6   | `p.textContent (después del innerHTML)`                     | Se muestra todo el texto al estar entre comillas |            |
+| 7   | `document.getElementById("precio") (después del innerHTML)` | Se muestra todo el texto al estar entre comillas |            |
 
 **Autoevaluación**
 
