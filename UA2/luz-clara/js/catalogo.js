@@ -21,7 +21,7 @@ function mostrarCatalogo() {
   //limpiar lista para no acumular al cambiar el filtro
   listCat.innerHTML = "";
   //crear <li> por servicio
-  eligidos.forEach((s) => {
+  elegidos.forEach((s) => {
     const li = document.createElement("li");
     li.textContent = `${s.nombre} . ¢${s.precio.toLocaleString("es-CR")}`;
     listCat.append(li);

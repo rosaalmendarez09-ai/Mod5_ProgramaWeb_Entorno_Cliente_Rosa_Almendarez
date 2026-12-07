@@ -5,7 +5,7 @@
     {
       "id": 1,
       "nombre": "Retrato individual",
-      "categoria": "Retrato",
+      "categoria": "retrato",
       "precio": 45000,
       "disponible": true
     },
@@ -13,7 +13,7 @@
     {
       "id": 2,
       "nombre": "Retrato familiar",
-      "categoria": "Retrato",
+      "categoria": "retrato",
       "precio": 65000,
       "disponible": true
     },
@@ -37,7 +37,7 @@
     {
       "id": 5,
       "nombre": "Evento corporativo",
-      "categoria": "Evento",
+      "categoria": "evento",
       "precio": 120000,
       "disponible": true
     },
