@@ -51,8 +51,7 @@ formulario.addEventListener("submit", (evento) => {
 
 //PARTE C: (S15) Al cargar la pagina recuepre las reservas guardadas
 //guardar lo de controlador en localStorage
-formulario.reset();
-ayudaTipo.textContent = "";
+
 if (reservas.cargar()) {
   reservas.actualizar(); // la VISTA muestrar las guardadas
   console.log("Reservas recuperadas de localStorage");
