@@ -3,7 +3,7 @@ const formulario = document.querySelector("#inscripcion-form");
 
 const seccion = document.getElementById("inscripcion");
 
-const nombre = document.getElementById("nombre").value.trim();
+const nombres = document.getElementById("nombre").value.trim();
 
 const cocina = {
   cocina: "Cocina de la casa",
