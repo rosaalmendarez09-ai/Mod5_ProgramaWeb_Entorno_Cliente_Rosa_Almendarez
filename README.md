@@ -692,15 +692,15 @@ body
 
 **¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe)
 
-| #   | Código                                                      | Mi predicción                                    | Comprobado |
-| --- | ----------------------------------------------------------- | ------------------------------------------------ | ---------- |
-| 1   | `document.getElementById("titulo").textContent`             | Se muestra todo el texto al estar entre comillas | ✅         |
-| 2   | `document.getElementsByClassName("plato").length`           | Se muestra todo el texto al estar entre comillas | ✅         |
-| 3   | `document.querySelector(".plato").textContent`              | Se muestra todo el texto al estar entre comillas | ✅         |
-| 4   | `document.querySelectorAll("li")[1].textContent`            | Se muestra todo el texto al estar entre comillas | ✅         |
-| 5   | `document.getElementById("precio").parentElement.tagName`   | Se muestra todo el texto al estar entre comillas | ✅         |
-| 6   | `p.textContent (después del innerHTML)`                     | Se muestra todo el texto al estar entre comillas | ✅         |
-| 7   | `document.getElementById("precio") (después del innerHTML)` | Se muestra todo el texto al estar entre comillas | ✅         |
+| #   | Código                                                      | Mi predicción                   | Comprobado |
+| --- | ----------------------------------------------------------- | ------------------------------- | ---------- |
+| 1   | `document.getElementById("titulo").textContent`             | Menu del dia                    |            |
+| 2   | `document.getElementsByClassName("plato").length`           | 2                               |            |
+| 3   | `document.querySelector(".plato").textContent`              | olla de carne y arroz con leche |            |
+| 4   | `document.querySelectorAll("li")[1].textContent`            | arroz con leche                 |            |
+| 5   | `document.getElementById("precio").parentElement.tagName`   |                                 |            |
+| 6   | `p.textContent (después del innerHTML)`                     |                                 |            |
+| 7   | `document.getElementById("precio") (después del innerHTML)` |                                 |            |
 
 **Autoevaluación**
 
