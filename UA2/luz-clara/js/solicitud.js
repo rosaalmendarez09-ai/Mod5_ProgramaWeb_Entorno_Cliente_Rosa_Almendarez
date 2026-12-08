@@ -49,7 +49,7 @@ formulario.addEventListener("submit", (evento) => {
   ayudaTipo.textContent = "";
 });
 
-//PARTE C: (S15) Al cargar la pagina recuepre las reservas guardadas
+//PARTE C: (S15) Al cargar la pagina recupere las reservas guardadas
 //guardar lo de controlador en localStorage
 
 if (reservas.cargar()) {
