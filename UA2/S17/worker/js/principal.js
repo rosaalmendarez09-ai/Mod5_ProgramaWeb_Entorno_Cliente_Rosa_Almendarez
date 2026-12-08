@@ -15,20 +15,17 @@ contador.addEventListener("click", () => {
 
 function esPrimo(n) {
   for (let d = 2; d * d <= n; d++) {
-    if (n % d === 0) {
-      return false;
-    }
-    return n > 1;
+    if (n % d === 0) return false;
   }
+  return n > 1;
 }
 
 document.getElementById("sin-worker").addEventListener("click", () => {
   const inicio = Date.now();
   let primos = 0;
-  for (let n = 2; n < Number(limite.value); n++) {
-    if (primos(n)) {
-      primos++;
-    }
+  for (let n = 2; n <= Number(limite.value); n++) {
+    //congela la pagina
+    if (esPrimo(n)) primos++;
   }
 
   const ms = Date.now() - inicio;
@@ -39,15 +36,20 @@ document.getElementById("sin-worker").addEventListener("click", () => {
 //PARTE B CON WORKER
 document.getElementById("con-worker").addEventListener("click", () => {
   const inicio = Date.now();
-  resultado.textContent = "Calculando con worker...";
+  resultado.textContent = "Calculando en el worker...";
+
+  // CREAR
   const trabajador = new Worker("js/calculo.js");
+  // RECIBIR
   trabajador.onmessage = (evento) => {
     const ms = Date.now() - inicio;
     resultado.textContent = `CON worker: ${evento.data} primos (${ms} ms)`;
-    console.log(resultado.textContent0);
+    console.log(resultado.textContent);
+    // CERRAR
     trabajador.terminate();
   };
 
+  // ENVIAR
   trabajador.postMessage(Number(limite.value));
   console.log("La página sigue libre mientras el worker calcula");
 });

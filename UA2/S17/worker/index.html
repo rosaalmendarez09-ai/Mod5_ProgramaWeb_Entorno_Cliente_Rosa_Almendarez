@@ -1,22 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sn">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Worker . ¿Se congela la página?</title>
-</head>
-<body>
-  <h1>¿Se congela la página?</h1>
-    <input type="number" id="limite" value="10000000">
-    <label for="limite">Contar numeros primos hasta:</label>
-  </p>
-  <button type="button" id="sin-worker">Calcular SIN Worker</button>
-  <button type="button" id="con-worker">Calcular CON Worker</button>
-  <p id="resultado">Elija una opción</p>
-  <hr>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Worker . ¿Se congela la página?</title>
+  </head>
+  <body>
+    <h1>¿Se congela la página?</h1>
+    <p>
+      <label for="limite">Contar numeros primos hasta:</label>
+      <input type="number" id="limite" value="10000000" />
+    </p>
+    <button type="button" id="sin-worker">Calcular SIN Worker</button>
+    <button type="button" id="con-worker">Calcular CON Worker</button>
+    <p id="resultado">Elija una opción</p>
+    <hr />
 
-  <!--Para comprobar si la npágina responde mientras calcula-->
-  <button type="button" id="contador">Click aquí: 0</button>
-  <script src="js/principal.js"></script>
-</body>
+    <!--Para comprobar si la npágina responde mientras calcula-->
+    <button type="button" id="contador">Click aquí: 0</button>
+    <script src="js/principal.js"></script>
+  </body>
 </html>
