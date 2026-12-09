@@ -43,7 +43,7 @@ document.getElementById("con-worker").addEventListener("click", () => {
   // RECIBIR
   trabajador.onmessage = (evento) => {
     const ms = Date.now() - inicio;
-    resultado.textContent = `CON worker: ${evento.data} primos (${ms} ms)`;
+    resultado.textContent = `Con worker: ${evento.data} primos (${ms} ms)`;
     console.log(resultado.textContent);
     // CERRAR
     trabajador.terminate();
