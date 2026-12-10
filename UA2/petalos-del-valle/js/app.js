@@ -29,6 +29,7 @@ let registros = [];     // objetos Registro
 const colones = (n) => `₡${n.toLocaleString("es-CR")}`;
 
 // switch: devuelve el nombre visible de cada categoría
+//?Convierte los codigos desde json para mostrar las catgorias
 function nombreCategoria(categoria) {
   switch (categoria) {
     case "ramo":
@@ -43,15 +44,21 @@ function nombreCategoria(categoria) {
     default:
       return "Otra categoría";
   }
-  // Pista: switch (categoria) {
-  //   case "ramo": return "Ramos"; … default: … }
 }
+
 
 // ---------- 1. Catálogo
 function mostrarCatalogo() {
-  // a) elegidos = catalogo.filter(…) según filtro.value ("todos" o categoría)
-  // b) destacado = catalogo.find(…) con x.destacado
-  // c) vaciar la lista (innerHTML = "") y recorrer elegidos con for…of:
+  //?Devuelve todos los servicios o la categoría elegida
+  elegidos = catalogo.filter((servicio) => "todos" || servicio.categoria === filtro.value);
+
+
+  const destacado = catalogo.find((servicio) => servicio.destacado === true); //?Busca el servocio destacado en catalogo
+ 
+  listaCatalogo.innerHTML ="";//? Es casi obligatorio limpiar para no duplicar elementos
+
+ 
+  // recorrer elegidos con for…of:
   //    crear un <li> con: nombre · categoría · precio
   //    si NO está disponible: classList.add("agotado") y agregar " (agotado)"
   //    si es el destacado: classList.add("destacado") y prepend;
