@@ -1,0 +1,21 @@
+{
+  "negocio": "Pétalos del Valle",
+  "arreglos": [
+    { "codigo": "FL-01", "nombre": "Ramo de rosas rojas", "categoria": "ramo",
+      "precio": 18500, "disponible": true, "destacado": false },
+    { "codigo": "FL-02", "nombre": "Ramo de girasoles", "categoria": "ramo",
+      "precio": 14000, "disponible": true, "destacado": true },
+    { "codigo": "FL-03", "nombre": "Ramo de tulipanes", "categoria": "ramo",
+      "precio": 22000, "disponible": false, "destacado": false },
+    { "codigo": "FL-04", "nombre": "Orquídea en maceta", "categoria": "planta",
+      "precio": 16500, "disponible": true, "destacado": false },
+    { "codigo": "FL-05", "nombre": "Suculentas en caja", "categoria": "planta",
+      "precio": 9500, "disponible": true, "destacado": false },
+    { "codigo": "FL-06", "nombre": "Centro de mesa", "categoria": "evento",
+      "precio": 12000, "disponible": true, "destacado": false },
+    { "codigo": "FL-07", "nombre": "Arco floral", "categoria": "evento",
+      "precio": 85000, "disponible": false, "destacado": false },
+    { "codigo": "FL-08", "nombre": "Bouquet de novia", "categoria": "evento",
+      "precio": 45000, "disponible": true, "destacado": false }
+  ]
+}
