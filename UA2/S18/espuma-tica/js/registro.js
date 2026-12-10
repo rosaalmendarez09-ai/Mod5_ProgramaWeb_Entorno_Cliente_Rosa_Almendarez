@@ -8,38 +8,39 @@ const PORCENTAJE_DESCUENTO = 10; // % de descuento
 class Registro {
   constructor(cliente, item, cantidad, extra, fecha) {
     this.cliente = cliente;
-    this.item = item;
+    this.item = item; //datos de json
     this.cantidad = Number(cantidad); //cambia la entrada string a numero
     this.extra = extra;
-    this.fecha = fecha || new Date().toISOString();
+    this.fecha = fecha || new Date().toISOString(); //no viene la fecha entonces la creamos con .toISOString()
   }
 
   subtotal() {
-    return this.item.precio * this.cantidad;
     // precio del item × cantidad
+    return this.item.precio * this.cantidad;
   }
 
   descuento() {
     if (this.cantidad >= CANTIDAD_DESCUENTO) {
-      return Math.round((this.subtotal() * PORCENTAJE_DESCUENTO) / 100); //redondeado
+      return Math.round((this.subtotal() * PORCENTAJE_DESCUENTO) / 100);
     }
     return 0;
   }
 
   total() {
-    const extra = this.extra ? PRECIO_EXTRA : 0;
-    return this.subtotal() - this.descuento() + extra;
+    const costExtra = this.extra ? PRECIO_EXTRA : 0;
+    return this.subtotal() - this.descuento() + costExtra;
     // subtotal - descuento + (PRECIO_EXTRA si extra es true; si no, 0)
   }
 
+  // "cliente · cantidad × nombre · ₡total · fecha"
+  // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
   resumen() {
-    const dia = new Date(this.fecha).toLocaleDateString("es-CR");
-    return (
-      `${this.cliente} . ${this.cantidad} X ${this.item.nombre}` +
-      ` . ₡{this.total().toLocaleString("es-CR")} . ${dia}`
-    );
+    const totalFormateado = this.total().toLocaleString("es-CR");
+
+    const fechaFormateado = new Date(this.fecha).toLocaleDateString("es-CR");
+
+    return `${this.cliente} . ${this.cantidad} x ${this.item.nombre} . ₡${totalFormateado} . ${fechaFormateado}`;
   }
 }
 
-// "cliente · cantidad × nombre · ₡total · fecha"
-// Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
+// Better Comments extension
