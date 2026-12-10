@@ -694,13 +694,13 @@ body
 
 | #   | Código                                                      | Mi predicción                   | Comprobado |
 | --- | ----------------------------------------------------------- | ------------------------------- | ---------- |
-| 1   | `document.getElementById("titulo").textContent`             | Menu del dia                    |            |
-| 2   | `document.getElementsByClassName("plato").length`           | 2                               |            |
-| 3   | `document.querySelector(".plato").textContent`              | olla de carne y arroz con leche |            |
-| 4   | `document.querySelectorAll("li")[1].textContent`            | arroz con leche                 |            |
-| 5   | `document.getElementById("precio").parentElement.tagName`   |                                 |            |
-| 6   | `p.textContent (después del innerHTML)`                     |                                 |            |
-| 7   | `document.getElementById("precio") (después del innerHTML)` |                                 |            |
+| 1   | `document.getElementById("titulo").textContent`             | Menu del dia                    |  correcto  |
+| 2   | `document.getElementsByClassName("plato").length`           | 2                               |  correcto  |
+| 3   | `document.querySelector(".plato").textContent`              | olla de carne y arroz con leche |  correcto  |
+| 4   | `document.querySelectorAll("li")[1].textContent`            | arroz con leche                 |  correcto  |
+| 5   | `document.getElementById("precio").parentElement.tagName`   | P                               |  correcto  |
+| 6   | `p.textContent (después del innerHTML)`                     | Precio ₡4 500                   |Precio: ₡4 500|
+| 7   | `document.getElementById("precio") (después del innerHTML)` | <span id="precio">₡4 500</span> |  correcto  |
 
 **Autoevaluación**
 
@@ -722,11 +722,11 @@ body
 
 | #   | Situación                                                         | Mi predicción | Comprobado |
 | --- | ----------------------------------------------------------------- | ------------- | ---------- |
-| 1   | `boton.addEventListener("click", avisar())`                       |               |            |
-| 2   | `boton.addEventListener("onclick", avisar)`                       |               |            |
-| 3   | `form.addEventListener("submit", () => { … }) sin preventDefault` |               |            |
-| 4   | `Doble clic en un título de clic.js`                              |               |            |
-| 5   | `"7" + 1 al leer personas sin Number`                             |               |            |
+| 1   | `boton.addEventListener("click", avisar())`                       |Ejecuta avisar |            |
+| 2   | `boton.addEventListener("onclick", avisar)`                       |Evento incorrecto es click|            |
+| 3   | `form.addEventListener("submit", () => { … }) sin preventDefault` |Ejecuta y envia pero no se guarda al recargar la pagina|            |
+| 4   | `Doble clic en un título de clic.js`                              |Se ejecuta dos veces el click|            |
+| 5   | `"7" + 1 al leer personas sin Number`                             |"71"              |            |
 
 **Autoevaluación**
 
@@ -748,9 +748,9 @@ body
 
 | #   | Código                                                              | Mi predicción | Comprobado |
 | --- | ------------------------------------------------------------------- | ------------- | ---------- |
-| 1   | `c.style.color (el color viene del <style>)`                        |               |            |
-| 2   | `c.style.color después de c.style.color = "red"`                    |               |            |
-| 3   | `c.classList.toggle("activa") (no la tiene)`                        |               |            |
+| 1   | `c.style.color (el color viene del <style>)`                        |   ""          |            |
+| 2   | `c.style.color después de c.style.color = "red"`                    |   "red"       |            |
+| 3   | `c.classList.toggle("activa") (no la tiene)`                        |Agrega activa(true)|            |
 | 4   | `c.classList.contains("activa")`                                    |               |            |
 | 5   | `c.classList.toggle("activa") otra vez`                             |               |            |
 | 6   | `c.className después de add("x") dos veces`                         |               |            |
@@ -874,6 +874,34 @@ body
 | Recuerdo la elección de un select con localStorage.                       |     |        |
 
 </details>
+
+<details>
+<summary>▼<b>Clase 18 · 09/12/2026 · Web Workers y simulacro de la AC N.º 1</b></summary>
+
+**Simulacro de la AC N.º 1** (Lavacar Espuma Tica · carpeta `espuma-tica/`)
+
+| Requisito | Lo logré | Me faltó / Qué repaso |
+|---|---|---|
+| R1 Estructura, enlaces y commits |  |  |
+| R2 Clase Registro |  |  |
+| R3 Catálogo con fetch |  |  |
+| R4 Filtro y resumen |  |  |
+| R5 Formulario |  |  |
+| R6 Historial guardado |  |  |
+| R7 Ubicación guardada |  |  |
+| R8 Calidad del código |  |  |
+
+**Autoevaluación de Web Workers** (tema de la S18; no se evalúa en la AC N.º 1)
+
+| Indicador | Sí | Aún no |
+|---|---|---|
+| Creo un worker con new Worker. | | |
+| Envío y recibo datos con postMessage y onmessage. | | |
+| Detengo un worker con terminate. | | |
+| Sé por qué el worker no puede usar document. | | |
+
+</details>
+
 
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
