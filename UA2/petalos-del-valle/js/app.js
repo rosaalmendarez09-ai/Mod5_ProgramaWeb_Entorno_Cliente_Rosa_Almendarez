@@ -33,14 +33,14 @@ const colones = (n) => `₡${n.toLocaleString("es-CR")}`;
 function nombreCategoria(categoria) {
   switch (categoria) {
     case "ramo":
-     return "Ramo";
+      return "Ramo";
 
-     case "planta":
-     return "Planta";
+    case "planta":
+      return "Planta";
 
-     case "evento":
-     return "Evento";
-  
+    case "evento":
+      return "Evento";
+
     default:
       return "Otra categoría";
   }
@@ -54,28 +54,80 @@ function mostrarCatalogo() {
 
 
   const destacado = catalogo.find((servicio) => servicio.destacado === true); //?Busca el servocio destacado en catalogo
- 
-  listaCatalogo.innerHTML ="";//? Es casi obligatorio limpiar para no duplicar elementos
 
- 
-  // recorrer elegidos con for…of:
-  //    crear un <li> con: nombre · categoría · precio
-  //    si NO está disponible: classList.add("agotado") y agregar " (agotado)"
-  //    si es el destacado: classList.add("destacado") y prepend;
-//    si no, append
-  // d) disponibles = elegidos.filter(…); suma con reduce; promedio redondeado
+  listaCatalogo.innerHTML = "";//? Es casi obligatorio limpiar para no duplicar elementos
+
+  for (const servicio of elegidos) { //?recorro cada servicio
+    const elemento = document.createElement("li");
+    let texto = `${servicio.nombre} · ${nombreCategoria(servicio.categoria)} · ${colones(servicio.precio)}`;
+
+    //? identifico servicios no disponibles
+    if (!servicio.disponible) {
+      elemento.classList.add("agotado");
+      texto += " (agotado)";
+    }
+
+    //? al destacado le doy la class"destacado"
+    if (destacado && servicio.codigo === destacado.codigo) {
+
+      // si es el destacado: classList.add("destacado") y prepend;
+      elemento.classList.add("destacado");
+      texto += " << Recomendado";
+      elemento.textContent = texto;
+      listaCatalogo.prepend(elemento);
+
+    } else {  //    si no, append
+      elemento.textContent = texto;
+      listaCatalogo.append(elemento);
+    }
+  }
+
+  // d) disponibles = elegidos.filter(…); 
+  const disponibles = elegidos.filter((servicio) => servicio.disponible);
+  //suma con reduce;
+  const suma = disponibles.reduce((acumulado, servicio) =>
+    acumulado + servicio.precio, 0
+  );
+  //promedio redondeado;
+  const promedio = disponibles.length > 0
+    ? Math.round(suma / disponibles.length)
+    : 0; //?utilizo ternario
+
   // e) resumen: "N disponibles · promedio ₡X"
+  resumenCatalogo.textContent =
+    `${disponibles.length} disponibles · promedio ${colones(promedio)}`;
 }
 
+//!==
 function llenarSelect() {
-  // Por cada disponible: crear <option> con value = codigo
-  // y texto = nombre (precio)
+  selItem.innerHTML = "";//? obligatorio limpiar para evitar duplicados
+
+  for (const servicioD of disponibles) {
+    const opcion = document.createElement("option");
+
+    //? Por cada disponible: crear <option> con value = codigo
+    opcion.value = servicioD.codigo;
+
+    //? nombre y el precio en colones.
+    opcion.textContent = `${servicioD.nombre} (${colones(servicioD.precio)})`;
+
+    selItem.append(opcion);
+  }
 }
 
 // ---------- 2. Formulario
 function registroDelFormulario() {
+
   // Buscar el item elegido con find (codigo === selItem.value)
-  // return new Registro(nombre sin espacios, item, cantidad, extra.checked)
+  const itemElegido = catalogo.find((servicio) => servicio.codigo === selItem.value);
+
+  //evitamos errores sino seleccionaron servicio
+  if (!itemElegido) {
+    return null;
+  }
+
+  //?nombre sin espacios para eso usamos el .trim()
+  return new Registro(cliente.value.trim(), itemElegido, cantidad.value, extra.checked);
 }
 
 function revisarFormulario() {
