@@ -4,6 +4,7 @@
 // Pruebe con Live Server y la consola (F12) después de cada sección.
 
 // ---------- Elementos de la página (YA ESTÁN LISTOS)
+const botonUb = document.getElementById("ubicar");
 const filtro = document.getElementById("filtro");
 const listaCatalogo = document.getElementById("lista-catalogo");
 const resumenCatalogo = document.getElementById("resumen-catalogo");
@@ -17,6 +18,7 @@ const enviar = document.getElementById("enviar");
 const listaRegistros = document.getElementById("lista-registros");
 const textoUbicacion = document.getElementById("texto-ubicacion");
 
+
 // ---------- Datos
 const CLAVE_REGISTROS = "petalos-del-valle.registros";
 const CLAVE_UBICACION = "petalos-del-valle.ubicacion";
@@ -28,6 +30,19 @@ const colones = (n) => `₡${n.toLocaleString("es-CR")}`;
 
 // switch: devuelve el nombre visible de cada categoría
 function nombreCategoria(categoria) {
+  switch (categoria) {
+    case "ramo":
+     return "Ramo";
+
+     case "planta":
+     return "Planta";
+
+     case "evento":
+     return "Evento";
+  
+    default:
+      return "Otra categoría";
+  }
   // Pista: switch (categoria) {
   //   case "ramo": return "Ramos"; … default: … }
 }
