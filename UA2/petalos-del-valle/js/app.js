@@ -238,7 +238,7 @@ function mostrarUbicacion(ubicacion) {
 
   const fechaFormateada = new Date(ubicacion.fecha).toLocaleString("es-CR");//formato local
 
-  textoUbicacion.textContent = `Ubicación guardada: ${ubicacion.lat}, ${ubicacion.lng} . ${fechaFormateada}`;
+  textoUbicacion.textContent = `Ubicación guardada: ${ubicacion.lat}, ${ubicacion.lng} · ${fechaFormateada}`;
 }
 
 botonUb.addEventListener("click", () => {
