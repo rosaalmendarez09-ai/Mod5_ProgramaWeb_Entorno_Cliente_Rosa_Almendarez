@@ -50,25 +50,25 @@ function nombreCategoria(categoria) {
 // ---------- 1. Catálogo
 function mostrarCatalogo() {
   //?Devuelve todos los servicios o la categoría elegida
-  const elegidos = catalogo.filter((servicio) => "todos" || servicio.categoria === filtro.value);
+  const elegidos = catalogo.filter((servicio) => filtro.value === "todos" || servicio.categoria === filtro.value);
 
   const destacado = catalogo.find((servicio) => servicio.destacado === true); //?Busca el servocio destacado en catalogo
 
   listaCatalogo.innerHTML = "";//? Es casi obligatorio limpiar para no duplicar elementos
 
-  for (const arreglos of elegidos) { //?recorro cada servicio
+  for (const arreglo of elegidos) { //?recorro cada servicio
     const elemento = document.createElement("li");
 
-    let texto = `${arreglos.nombre} · ${nombreCategoria(arreglos.categoria)} · ${colones(arreglos.precio)}`;
+    let texto = `${arreglo.nombre} · ${nombreCategoria(arreglo.categoria)} · ${colones(arreglo.precio)}`;
 
     //? identifico servicios no disponibles
-    if (!arreglos.disponible) {
+    if (!arreglo.disponible) {
       elemento.classList.add("agotado");
       texto += " (agotado)";
     }
 
     //? al destacado le doy la class"destacado"
-    if (destacado && arreglos.codigo === destacado.codigo) {
+    if (destacado && arreglo.codigo === destacado.codigo) {
       // si es el destacado: classList.add("destacado") y prepend;
       elemento.classList.add("destacado");
       texto += " << Recomendado";
@@ -244,7 +244,7 @@ function mostrarUbicacion(ubicacion) {
 
 botonUb.addEventListener("click", () => {
   //importante porque hay navegadores que no tienen disponible la geolocalizacion
-  if (!("geolocalizacion" in navigator)) {
+  if (!("geolocation" in navigator)) {
     textoUbicacion.textContent = "¡La ubicación no está disponible!";
     return;
   }
