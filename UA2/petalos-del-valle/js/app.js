@@ -33,13 +33,13 @@ const colones = (n) => `₡${Number(n).toLocaleString("es-CR")}`;
 function nombreCategoria(categoria) {
   switch (categoria) {
     case "ramo":
-      return "Ramo";
+      return "Ramos";
 
     case "planta":
-      return "Planta";
+      return "Plantas";
 
     case "evento":
-      return "Evento";
+      return "Eventos";
 
     default:
       return "Otra categoría";
@@ -71,7 +71,6 @@ function mostrarCatalogo() {
     if (destacado && arreglo.codigo === destacado.codigo) {
       // si es el destacado: classList.add("destacado") y prepend;
       elemento.classList.add("destacado");
-      texto += " << Recomendado";
       elemento.textContent = texto;
       listaCatalogo.prepend(elemento);
     } else {  //    si no, append

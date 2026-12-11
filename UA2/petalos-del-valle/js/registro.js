@@ -30,7 +30,7 @@ class Registro {
     return 0; //?si no hay descuento 
   }
 
-  total() { //?verifico con ternario si lleva el extra o no.
+  total() { //? verifico con ternario si lleva el extra o no.
     const dedicadaExtra = this.extra ? PRECIO_EXTRA : 0;
     // subtotal - descuento + (PRECIO_EXTRA si extra es true; si no, 0)
     return this.subtotal() - this.descuento() + dedicadaExtra;
@@ -41,6 +41,6 @@ class Registro {
     const formateadoFecha = new Date(this.fecha).toLocaleDateString("es-CR");//?fecha con formato
     // "cliente · cantidad × nombre · ₡total · fecha"
     // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
-    return `${this.cliente} - ${this.cantidad} x ${this.item.nombre} - ¢${formateadoTotal} - ${formateadoFecha}`; //? utilizo plantilla literals 
+    return `${this.cliente} · ${this.cantidad} × ${this.item.nombre} · ₡${formateadoTotal} · ${formateadoFecha}`; //? utilizo plantilla literals 
   }
 }
