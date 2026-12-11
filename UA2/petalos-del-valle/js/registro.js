@@ -12,20 +12,20 @@ class Registro {
     // cantidad llega como texto → Number(cantidad)
     this.cantidad = Number(cantidad);//?convertir la entrada a numero
     this.extra = Boolean(extra);//?true or false
-     // fecha: si no viene, new Date().toISOString()
+    // fecha: si no viene, new Date().toISOString()
     this.fecha = fecha || new Date().toISOString();
   }
 
-  subtotal() { 
-    this.item.precio * this.cantidad; //?multiplica el precio * cantidad
+  subtotal() {
+    return this.item.precio * this.cantidad; //?multiplica el precio * cantidad
     // precio del item × cantidad
   }
 
-  descuento() { 
+  descuento() {
     // if: cantidad >= CANTIDAD_DESCUENTO 
     if (this.cantidad >= CANTIDAD_DESCUENTO) { //?aplica el descuento si la cantidad es mayor o igual a 3
       //     subtotal × PORCENTAJE / 100 (redondeado)
-      return Math.round(this.subtotal * PORCENTAJE_DESCUENTO / 100); //?redondeo con Math al más cercano
+      return Math.round(this.subtotal() * PORCENTAJE_DESCUENTO / 100); //?redondeo con Math al más cercano
     }  // si no, 0
     return 0; //?si no hay descuento 
   }
@@ -41,6 +41,6 @@ class Registro {
     const formateadoFecha = new Date(this.fecha).toLocaleDateString("es-CR");//?fecha con formato
     // "cliente · cantidad × nombre · ₡total · fecha"
     // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
-    return`${this.cliente} - ${this.cantidad} x ${this.item.nombre} - ¢${formateadoTotal} - ${formateadoFecha}`; //? utilizo plantilla literals 
+    return `${this.cliente} - ${this.cantidad} x ${this.item.nombre} - ¢${formateadoTotal} - ${formateadoFecha}`; //? utilizo plantilla literals 
   }
 }
