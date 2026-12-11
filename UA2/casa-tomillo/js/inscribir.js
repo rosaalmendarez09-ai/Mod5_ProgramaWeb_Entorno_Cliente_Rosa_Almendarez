@@ -1,7 +1,8 @@
 //inscribir.js - Formulario
 const formulario = document.querySelector("#inscripcion-form");
 const seccion = document.getElementById("inscripcion");
-const nombres = document.getElementById("nombre").value.trim();
+const nombres = document.getElementById("nombre");
+const cupos = document.getElementById("personas");
 
 const cocina = {
   cocina: "Cocina de la casa",
@@ -9,8 +10,15 @@ const cocina = {
   reposteria: "Repostería",
 };
 
-const cupos = document.getElementById("personas");
+cupos.addEventListener("input", (inscribir) => {
+  inscribir.preventDefault();
 
-// formulario.addEventListener("submit", (inscribir) => {
-//   evento.preventDefault();
-// });
+
+  const nombre = nombres.value.trim();
+  const cupo = Number(cupos.value);
+
+  grupoPan.inscribir(nombre, cupo);
+  grupoPan.actualizar();
+  formulario.reset();
+
+});
